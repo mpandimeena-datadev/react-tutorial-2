@@ -3,7 +3,7 @@ import React from 'react';
 class Car extends React.Component {
     constructor() {
         super()
-        this.state = {color: "Red", M}
+        this.state = {color: "Red", model: "SP 125"}
     }
     render() { 
         return <>
