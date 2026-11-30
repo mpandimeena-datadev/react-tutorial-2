@@ -8,6 +8,6 @@ class Car extends React.Component {
         }
     }
     render() { 
-        return <h1>My Car Color is Red</h1>
+        return <h1>My Car Color is {this.state.color}</h1>
     }
 }
