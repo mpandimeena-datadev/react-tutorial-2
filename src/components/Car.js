@@ -11,7 +11,6 @@ class Car extends React.Component {
         return <>
             <h1>My Car Color is {this.state.color}</h1>
             <button onClick={() => {this.setState({color: 'Blue'})}}>Change Color</button>
-        
         </>
     }
 }
