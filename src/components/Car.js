@@ -7,7 +7,7 @@ class Car extends React.Component {
     }
     render() { 
         return <>
-            <h1>My Car Color is {this.state.color} and model is {this.state.model}</h1>
+            <h1>My Car Color is {this.state.color} and Model is {this.state.model}</h1>
             <button onClick={() => {this.setState({color: 'Blue'})}}>Change Color</button>
         </>
     }
