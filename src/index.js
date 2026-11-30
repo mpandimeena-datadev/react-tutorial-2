@@ -12,7 +12,7 @@ root.render(
   <React.StrictMode>
     <FavoriteColor />
     <Car />
-    <Scooter /
+    <Scooter />
   </React.StrictMode>
 );
 
