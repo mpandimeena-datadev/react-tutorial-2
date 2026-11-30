@@ -1,7 +1,9 @@
 function FavoriteColor() {
     const color = "Blue";
-    return <h1>My Favorite Color is {color}</h1>
-            
+    return <>
+        <h1>My Favorite Color is {color}</h1>
+        <button onClick={() => { color = 'Blue' }}>Change Color</button>
+    </>
 }
 
-export default FavoriteColor;
+export default FavoriteColor
