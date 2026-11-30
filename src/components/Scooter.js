@@ -18,7 +18,7 @@ function Scooter() {
         <p>Color: {scooter.color}</p>
         <p>Brand: {scooter.brand}</p>
         <p>Model: {scooter.model}</p>
-        <p>Year: {scooter. year}</p>
+        <p>Year: {scooter.year}</p>
     </>
 }
 
