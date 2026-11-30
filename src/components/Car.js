@@ -4,7 +4,7 @@ class Car extends React.Component {
     constructor() {
         super()
         this.state = {
-            
+            color: "Red"
         }
     }
     render() { 
