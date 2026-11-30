@@ -1,5 +1,7 @@
+
+
 function Scooter() {
-    
+    const [color, setColor] = useState("Blue");
 
     return <>
         <h1>My Scooter </h1>
