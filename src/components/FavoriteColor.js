@@ -5,7 +5,7 @@ function FavoriteColor() {
     const [color, setColor] = useState("Blue");
     return <>
         <h1>My Favorite Color is {color}</h1>
-        <button onClick={() => {setColor('Blue')}}>Change Color</button>
+        <button onClick={() => {setColor('Red')}}>Change Color</button>
     </>
 }
 
