@@ -1,3 +1,5 @@
+import {useState} from 'react';
+
 function FavoriteColor() {
     let color = "Blue";
     return <>
