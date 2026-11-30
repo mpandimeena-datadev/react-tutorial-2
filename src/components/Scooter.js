@@ -15,10 +15,10 @@ function Scooter() {
 
     return <>
         <h1>My Scooter </h1>
-        <p>Color: {color}</p>
-        <p>Brand: {brand}</p>
-        <p>Model: {model}</p>
-        <p>Year: {year}</p>
+        <p>Color: {scooter.color}</p>
+        <p>Brand: {scooter.brand}</p>
+        <p>Model: {scooter.model}</p>
+        <p>Year: {scooter. year}</p>
     </>
 }
 
