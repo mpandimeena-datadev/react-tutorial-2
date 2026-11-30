@@ -13,7 +13,6 @@ function Scooter() {
         year: "2023"
     });
 
-
     return <>
         <h1>My Scooter </h1>
         <p>Color: {color}</p>
