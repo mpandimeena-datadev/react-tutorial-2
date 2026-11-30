@@ -17,7 +17,7 @@ function Scooter() {
         // setScooter({color: "Black"})
         setScooter(prevState => {
             return {...prevState, color: "Black"}
-        });
+        })
     }
 
     console.log('Current State', scooter)
