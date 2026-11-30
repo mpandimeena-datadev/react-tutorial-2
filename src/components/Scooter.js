@@ -7,3 +7,5 @@ function Scooter() {
         <p>Year: 2023</p>
     </>
 }
+
+export default Scooter
