@@ -24,7 +24,7 @@ function Scooter() {
         <p>Brand: {scooter.brand}</p>
         <p>Model: {scooter.model}</p>
         <p>Year: {scooter.year}</p>
-        <button onClick={}>Change Color</button>
+        <button onClick={updateColor}>Change Color</button>
     </>
 }
 
