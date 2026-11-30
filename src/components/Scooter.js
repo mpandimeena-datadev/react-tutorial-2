@@ -17,6 +17,7 @@ function Scooter() {
         setScooter({color: "Black"})
     }
 
+    console.log('current scooter state:', scooter);
 
     return <>
         <h1>My Scooter </h1>
