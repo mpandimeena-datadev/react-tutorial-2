@@ -13,12 +13,18 @@ function Scooter() {
         year: "2023"
     });
 
+    function updateColor() {
+        setScooter({color: "Black"})
+    }
+
+
     return <>
         <h1>My Scooter </h1>
         <p>Color: {scooter.color}</p>
         <p>Brand: {scooter.brand}</p>
         <p>Model: {scooter.model}</p>
         <p>Year: {scooter.year}</p>
+        <button onClick={}>Change Color</button>
     </>
 }
 
