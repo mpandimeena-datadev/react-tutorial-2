@@ -6,7 +6,12 @@ function Scooter() {
     // const [model, setModel] = useState("SP 125");
     // const [year, setYear] = useState("2023");
 
-    const [scooter, setScooter] = useState
+    const [scooter, setScooter] = useState({
+        color: "Matt Grey",
+        brand: "Honda",
+        model: "SP 125",
+        year: "2023"
+    });
 
 
     return <>
