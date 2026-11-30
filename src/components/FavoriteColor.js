@@ -1,5 +1,5 @@
 function FavoriteColor() {
-    return <h1>My favorite color is blue!</h1>
+    return <h1>My favorite color is Blue</h1>
 }
 
 export default FavoriteColor;
