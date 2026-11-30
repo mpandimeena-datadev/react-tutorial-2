@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 function Scooter() {
-    const [color, setColor] = useState("Blue");
+    const [color, setColor] = useState("Red");
 
     return <>
         <h1>My Scooter </h1>
