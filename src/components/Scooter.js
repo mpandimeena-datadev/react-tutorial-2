@@ -1,4 +1,6 @@
 function Scooter() {
+    
+
     return <>
         <h1>My Scooter </h1>
         <p>Color: Red  </p>
