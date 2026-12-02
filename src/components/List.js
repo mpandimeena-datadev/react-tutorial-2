@@ -1,7 +1,7 @@
 import { useState } from 'react'
 
 function  List() {
-    const[list, setList] = useState([])
+    const[list, setList] = useState(['test1', 'test2'])
 
     return <>
         <h1>List</h1>
@@ -10,3 +10,5 @@ function  List() {
         </ul>
     </>
 }
+
+export default List
