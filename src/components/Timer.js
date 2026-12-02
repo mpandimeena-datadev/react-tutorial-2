@@ -5,8 +5,8 @@ function Timer() {
     useEffect(() => {
         console.log('Screen Rendered!')
         // checkCount()
-        setCount(1)
-    }, [count])
+        // setCount(1)
+    }, [])
 
     function checkCount() {
         if(count > 10) {
