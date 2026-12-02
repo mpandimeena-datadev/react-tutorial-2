@@ -3,9 +3,20 @@ import { useEffect, useState } from "react"
 function Timer() {
     const [count, setCount] = useState(1)
     useEffect(() => {
-        console.log('Screen Rendered!')
+        // console.log('Screen Rendered!')
         checkCount()
     }, [count])
+
+    // useEffect(() => {
+    //     console.log('Screen Rendered!')
+    //     // checkCount()
+    //     // setCount(1)
+    //     setTimeout(() => {
+    //         setCount((previousState) => {
+    //             return previousState + 1
+    //         })
+    //     }, 1000)
+    // })
 
     function checkCount() {
         if(count > 10) {
