@@ -10,7 +10,7 @@ function Timer() {
     }
 
     return <>
-        <h1>I have rendered count items!</h1>
+        <h1>I have rendered {count} items!</h1>
         <button onClick={updateCount}>Increase Count</button>
         </>
 }
