@@ -7,8 +7,10 @@ function Timer() {
         // checkCount()
         // setCount(1)
         setTimeout(() => {
-
-        })
+            setCount((previousState) => {
+                return previousState + 1
+            })
+        }, 1000)
     })
 
     function checkCount() {
