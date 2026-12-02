@@ -1,8 +1,17 @@
 import { useEffect, useState } from "react"
 
 function Timer() {
-    const [count, setCount] = useState(1)
-    useEffect(() => {console.log('Screen Rendered!')}, [count])
+    const [count, setCount] = useState(0)
+    useEffect(() => {
+        console.log('Screen Rendered!')
+        checkCount()
+    }, [count])
+
+    function checkCount() {
+        if(count > 10) {
+            setCount(1)
+        }
+    }
 
     function updateCount() {
         setCount((previousState) => {return previousState+1})
