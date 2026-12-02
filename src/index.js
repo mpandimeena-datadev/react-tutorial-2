@@ -7,6 +7,7 @@ import FavoriteColor from './components/FavoriteColor';
 import Car from './components/Car';
 import Scooter from './components/Scooter';
 import List from './components/List';
+import Timer from './components/Timer';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -15,6 +16,7 @@ root.render(
     <Car />
     <Scooter />
     <List />
+    <Timer />
   </>
 );
 
