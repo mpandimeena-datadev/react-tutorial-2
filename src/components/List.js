@@ -10,6 +10,7 @@ function  List() {
         setCount((previousState) => {return previousState+1})
     }
 
+    console.log('Current State', list)
     return <>
         <h1>List</h1>
         <button onClick={addItem}>Add Item</button>
