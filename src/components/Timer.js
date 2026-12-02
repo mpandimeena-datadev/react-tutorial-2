@@ -4,14 +4,8 @@ function Timer() {
     const [count, setCount] = useState(0)
     useEffect(() => {
         console.log('Screen Rendered!')
-        // checkCount()
-        // setCount(1)
-        setTimeout(() => {
-            setCount((previousState) => {
-                return previousState + 1
-            })
-        }, 1000)
-    })
+        checkCount()
+    }, [count])
 
     function checkCount() {
         if(count > 10) {
