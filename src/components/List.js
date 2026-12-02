@@ -6,7 +6,7 @@ function  List() {
     return <>
         <h1>List</h1>
         <ul>{
-            list.map(el => <li>{el}</li>)}
+            list.map((el, index) => <li key={index}>{el}</li>)}
         </ul>
     </>
 }
