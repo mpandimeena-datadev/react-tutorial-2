@@ -6,7 +6,7 @@ function Timer() {
     const [count, setCount] = useState(0)
 
     function updateCount() {
-        setCount(() => {return previousState+1})
+        setCount((previousState) => {return previousState+1})
     }
 
     return <>
