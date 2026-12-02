@@ -12,11 +12,12 @@ import Timer from './components/Timer';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <>
-    <FavoriteColor />
+    {/* <FavoriteColor />
     <Car />
     <Scooter />
     <List />
-    <Timer />
+    <Timer /> */}
+    <App />
   </>
 );
 
