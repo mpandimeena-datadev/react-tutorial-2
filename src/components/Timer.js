@@ -6,7 +6,10 @@ function Timer() {
         console.log('Screen Rendered!')
         // checkCount()
         // setCount(1)
-    }, [])
+        setTimeout(() => {
+
+        })
+    })
 
     function checkCount() {
         if(count > 10) {
