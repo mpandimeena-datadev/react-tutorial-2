@@ -1,5 +1,7 @@
-function  useStat
-  
+import { useState } from 'react'
+
+function  List() {
+    const[list, setList] = useState([])
 
     return <>
         <h1>List</h1>
