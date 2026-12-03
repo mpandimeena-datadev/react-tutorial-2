@@ -14,15 +14,21 @@ function MyForm() {
         // console.log("Current State", name, age, email)
         console.log("Current State", inputs)
     }
-    
+
+    function handleChange(e) {
+        const name = e.target.name
+        const value = e.target.value
+        setInputs((previousState) => {return {...previousState, [name]: value}})
+    }
+
     return <form onSubmit={handleSubmit}>
         {/* <label>Enter Your Name: <input type="text" id="textInput" /></label> */}
         {/* <label>Enter Your Name: <input type="text" onChange={(e) => {setName (e.target.value) }} /></label><br />
         <label>Enter Your Age: <input type="text" onChange={(e) => {setAge (e.target.value) }} /></label><br />
         <label>Enter Your Email: <input type="text" onChange={(e) => {setEmail (e.target.value) }} /></label><br /> */}
-        <label>Enter Your Name: <input type="text" onChange={(e) => { setInputs ((previousState) => {return{...previousState, name: e.target.value}} ) }} /></label><br />
-        <label>Enter Your Age: <input type="text" onChange={(e) => { setInputs ((previousState) => {return{...previousState, age: e.target.value}} ) }} /></label><br />
-        <label>Enter Your Email: <input type="text" onChange={(e) => { setInputs ((previousState) => {return{...previousState, email: e.target.value}} ) }} /></label><br />
+        <label>Enter Your Name: <input type="text" name="name" onChange={handleChange} /></label><br />
+        <label>Enter Your Age: <input type="text" name="age" onChange={handleChange} /></label><br />
+        <label>Enter Your Email: <input type="text" name="email" onChange={handleChange} /></label><br />
         <input type="submit" value="Submit Form" />
     </form>
 }
