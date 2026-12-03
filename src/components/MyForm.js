@@ -2,6 +2,8 @@ import { useState } from 'react'
 
 function MyForm() {
     const [name, setName] = useState("")
+    const [age, setAge] = useState("")
+    const [email, setEmail] = useState("")
     // document.getElementById('textOInput').value
     // console.log("Current State", name)
     
@@ -14,6 +16,8 @@ function MyForm() {
     return <form onSubmit={handleSubmit}>
         {/* <label>Enter Your Name: <input type="text" id="textInput" /></label> */}
         <label>Enter Your Name: <input type="text" onChange={(e) => {setName (e.target.value) }} /></label>
+        <label>Enter Your Age: <input type="text" onChange={(e) => {setAge (e.target.value) }} /></label>
+        <label>Enter Your Email: <input type="text" onChange={(e) => {setEmail (e.target.value) }} /></label>
         <input type="submit" value="Submit Form" />
     </form>
 }
