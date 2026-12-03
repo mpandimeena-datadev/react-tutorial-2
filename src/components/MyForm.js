@@ -33,6 +33,7 @@ function MyForm() {
         <label>Enter Your Name: <input type="text" name="name" onChange={handleChange} /></label><br />
         <label>Enter Your Age: <input type="text" name="age" onChange={handleChange} /></label><br />
         <label>Enter Your Email: <input type="text" name="email" onChange={handleChange} /></label><br />
+        <label>Enter Your Phone Number: <input type="text" name="phone" onChange={handleChange} /></label><br />
         <input type="submit" value="Submit Form" />
     </form>
 }
