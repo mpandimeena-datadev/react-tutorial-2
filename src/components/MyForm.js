@@ -10,14 +10,14 @@ function MyForm() {
     function handleSubmit(e) {
         e.preventDefault()
         console.log("Form Submitted!")
-        console.log("Current State", name)
+        console.log("Current State", name, age, email)
     }
     
     return <form onSubmit={handleSubmit}>
         {/* <label>Enter Your Name: <input type="text" id="textInput" /></label> */}
-        <label>Enter Your Name: <input type="text" onChange={(e) => {setName (e.target.value) }} /></label>
-        <label>Enter Your Age: <input type="text" onChange={(e) => {setAge (e.target.value) }} /></label>
-        <label>Enter Your Email: <input type="text" onChange={(e) => {setEmail (e.target.value) }} /></label>
+        <label>Enter Your Name: <input type="text" onChange={(e) => {setName (e.target.value) }} /></label><br />
+        <label>Enter Your Age: <input type="text" onChange={(e) => {setAge (e.target.value) }} /></label><br />
+        <label>Enter Your Email: <input type="text" onChange={(e) => {setEmail (e.target.value) }} /></label><br />
         <input type="submit" value="Submit Form" />
     </form>
 }
