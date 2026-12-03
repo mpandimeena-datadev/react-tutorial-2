@@ -11,6 +11,7 @@ function MyForm() {
     function handleSubmit(e) {
         e.preventDefault()
         console.log("Form Submitted!")
+        // console.log("Current State", name, age, email)
         console.log("Current State", inputs)
     }
     
