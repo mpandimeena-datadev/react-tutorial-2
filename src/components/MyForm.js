@@ -4,9 +4,10 @@ function MyForm() {
     // const [name, setName] = useState("")
     // const [age, setAge] = useState("")
     // const [email, setEmail] = useState("")
-    const [inputs, setInputs] = useState({name: "", age: "", email: ""})
+    // const [inputs, setInputs] = useState({name: "", age: "", email: ""})
     // document.getElementById('textOInput').value
     // console.log("Current State", name)
+    const [inputs, setInputs] = useState({})
     
     function handleSubmit(e) {
         e.preventDefault()
