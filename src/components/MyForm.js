@@ -7,7 +7,7 @@ function MyForm() {
     // const [inputs, setInputs] = useState({name: "", age: "", email: ""})
     // document.getElementById('textOInput').value
     // console.log("Current State", name)
-    const [inputs, setInputs] = useState({phone: "+91 ", email: "@gmail.com", country: "India", about: "I'm A Student!"})
+    const [inputs, setInputs] = useState({phone: "+91 ", email: "@gmail.com", country: "India", about: "I'm a student!"})
     
     function handleSubmit(e) {
         e.preventDefault()
@@ -41,7 +41,7 @@ function MyForm() {
                 <option value="USA">USA</option>
                 <option value="UK">UK</option>
             </select></label><br />
-        <label>Enter About You: <textarea name="about" value={inputs.about} onChange={handleChange}></textarea></label><br/>
+        <label>Enter About You: <textarea name="about" value={inputs.about} onChange={handleChange} /></label><br/>
         <input type="submit" value="Submit Form" />
     </form>
 }
