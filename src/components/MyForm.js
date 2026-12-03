@@ -1,16 +1,17 @@
 import { useState } from 'react'
 
 function MyForm() {
-    const [name, setName] = useState("")
-    const [age, setAge] = useState("")
-    const [email, setEmail] = useState("")
+    // const [name, setName] = useState("")
+    // const [age, setAge] = useState("")
+    // const [email, setEmail] = useState("")
+    const [inputs, setInputs] = useState({name: "", age: "", email: ""})
     // document.getElementById('textOInput').value
     // console.log("Current State", name)
     
     function handleSubmit(e) {
         e.preventDefault()
         console.log("Form Submitted!")
-        console.log("Current State", name, age, email)
+        console.log("Current State", inputs)
     }
     
     return <form onSubmit={handleSubmit}>
