@@ -5,7 +5,8 @@ function MyForm() {
     // document.getElementById('textOInput').value
     // console.log("Current State", name)
     
-    function handleSubmit() {
+    function handleSubmit(e) {
+        e.preventDefault()
         console.log("Form Submitted!")
         console.log("Current State", name)
     }
