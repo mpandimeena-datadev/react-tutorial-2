@@ -36,6 +36,7 @@ function MyForm() {
         <label>Enter Your Phone Number: <input type="text" name="phone" onChange={handleChange} value={inputs.phone} /></label><br />
         <label>Enter Your Country: 
             <select name="country" onChange={handleChange} value={inputs.country} >
+                <option value="">Select</option>
                 <option value="India">India</option>
                 <option value="USA">USA</option>
                 <option value="UK">UK</option>
