@@ -41,7 +41,7 @@ function MyForm() {
                 <option value="USA">USA</option>
                 <option value="UK">UK</option>
             </select></label><br />
-        <label>Enter About You: <textarea name="about" onChange={handleChange} value={inputs.about} /></label><br />
+        <label>Enter About You: <textarea> I am a student</textarea></label><br/>
         <input type="submit" value="Submit Form" />
     </form>
 }
