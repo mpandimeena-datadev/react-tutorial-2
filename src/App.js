@@ -18,16 +18,18 @@ function App() {
             	<li><Link to='/contact-us'>Contact</Link></li>
 				<li><Link to='/user/1'>User 1</Link></li>
 				<li><Link to='/user/2'>User 2</Link></li>
-				<li><Link to='/books-types/old-books'>Old Books</Link></li>
-				<li><Link to='/books-types/new-books'>New Books</Link></li>
+				<li><Link to='/books/old-books'>Old Books</Link></li>
+				<li><Link to='/books/new-books'>New Books</Link></li>
           	</ul>
             <Routes>
                 <Route path='/' element={<Home/>} />
                 <Route path='/about' element={<About/>} />
                 <Route path='/contact-us' element={<Contact/>} />
 				<Route path='/user/:id' element={<User/>} />
-				<Route path='/books-types/old-books' element={<OldBooks/>} />
-				<Route path='/books-types/new-books' element={<NewBooks/>} />
+				<Route path='/books'>
+					<Route path='old-books' element={<OldBooks/>} />
+					<Route path='new-books' element={<NewBooks/>} />
+				</Route>
             </Routes>
         </BrowserRouter>
     </div>
