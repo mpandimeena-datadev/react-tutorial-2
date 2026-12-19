@@ -7,6 +7,7 @@ import User from './components/User';
 import OldBooks from './components/OldBooks';
 import NewBooks from './components/NewBooks';
 import Login from './components/Login';
+import Dashboard from './components/Dashboard';
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
 				<li><Link to='/books/old-books'>Old Books</Link></li>
 				<li><Link to='/books/new-books'>New Books</Link></li>
 				<li><Link to='/login'>Login</Link></li>
+				<li><Link to='/dashboard'>Dashboard</Link></li>
 
           	</ul>
             <Routes>
@@ -34,6 +36,7 @@ function App() {
 					<Route path='new-books' element={<NewBooks/>} />
 				</Route>
 				<Route path='/login' element={<Login/>} />
+				<Route path='/dashboard' element={<Dashboard/>} />
             </Routes>
         </BrowserRouter>
     </div>

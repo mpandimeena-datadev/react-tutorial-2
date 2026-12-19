@@ -8,4 +8,3 @@ export default function User() {
         <p>User ID is <b>{id}</b></p>
     </>
 }
- 
