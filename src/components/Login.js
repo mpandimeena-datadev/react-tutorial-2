@@ -5,7 +5,7 @@ export default function Login() {
     function onSubmit() {
         //code for checking user credentials
         //if credentials are correct, login success
-        const navigate = useNavigate();
+        const {navigate} = useNavigate();
         navigate('/dashboard');
     }
     return <>   
