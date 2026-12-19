@@ -2,10 +2,11 @@ import React from "react";
 import { useNavigate } from "react-router-dom";
 
 export default function Login() {
+    const navigate = useNavigate();
+
     function onSubmit() {
         //code for checking user credentials
         //if credentials are correct, login success
-        const {navigate} = useNavigate();
         navigate('/dashboard');
     }
     return <>   
